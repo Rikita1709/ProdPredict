@@ -162,7 +162,7 @@ Keep response under 180 words.
 
     response = client.chat.completions.create(
 
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
 
         messages=[
 
@@ -194,7 +194,7 @@ def ask_ai(question):
 
     response = client.chat.completions.create(
 
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
 
         messages=[
 
@@ -528,7 +528,7 @@ Keep your answer under 200 words.
 
             response = client.chat.completions.create(
 
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
 
                 messages=[
 
